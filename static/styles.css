@@ -1,0 +1,67 @@
+/* Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(125, 182, 35);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main white box */
+.container {
+    background-color: white;
+    padding: 40px 60px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 360px;
+}
+
+/* Form inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+/* Inputs focus effect */
+input:focus {
+    outline: none;
+    border-color: rgb(125, 182, 35);
+    box-shadow: 0 0 5px rgba(125, 182, 35, 0.5);
+}
+
+/* Button styling */
+button {
+    background-color: rgb(186, 25, 38);
+    color: white;
+    padding: 10px;
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Button hover */
+button:hover {
+    background-color: rgb(125, 182, 35);
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 20px;
+    color: rgb(186, 25, 38);
+}
